@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+:root { --blue: #2459d3; --navy: #14264b; --muted: #71809a; --bg: #f5f8ff; }
+html, body { margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--navy); }
+a { text-decoration: none; }
+.navbar { height: 76px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(calc((100% - 1120px)/2), 6%); background: white; box-shadow: 0 4px 24px #172c5010; }
+.brand { color: var(--navy); font-size: 24px; font-weight: 800; letter-spacing: -.7px; }
+.primaryButton { display: inline-flex; align-items: center; justify-content: center; border: 0; background: var(--blue); color: white; padding: 13px 19px; border-radius: 10px; font-weight: 700; cursor: pointer; box-shadow: 0 7px 16px #2459d333; }
+.primaryButton:hover, .downloadButton:hover { background: #1746b3; }
+.hero { text-align: center; padding: 82px 20px 75px; background: linear-gradient(135deg,#e8f0ff,#f7faff 70%); }
+.eyebrow { color: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+.hero h1 { font-size: clamp(36px,5vw,58px); line-height: 1.08; margin: 18px 0 14px; letter-spacing: -2px; }
+.hero h1 span { color: var(--blue); }
+.hero p { color: var(--muted); font-size: 16px; }
+.search { width: min(620px,90%); margin-top: 28px; padding: 17px 20px; border: 1px solid #d7e1f3; border-radius: 12px; font-size: 15px; outline: none; box-shadow: 0 8px 24px #1c37600c; }
+.search:focus, .uploadForm input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px #2459d31a; }
+.content { max-width: 1120px; margin: 55px auto 80px; padding: 0 22px; }
+.sectionHeading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 24px; }
+.sectionHeading h2 { margin: 7px 0 0; font-size: 28px; }
+.count { color: var(--muted); font-size: 13px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(245px,1fr)); gap: 20px; }
+.noteCard { background: white; border: 1px solid #e8edf6; border-radius: 16px; padding: 23px; box-shadow: 0 8px 26px #172c5009; }
+.pdfIcon { display: inline-flex; align-items: center; justify-content: center; width: 43px; height: 43px; border-radius: 12px; color: #e34c4c; background: #fff0f0; font-size: 12px; font-weight: 900; margin-bottom: 18px; }
+.subject { display: block; color: var(--blue); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+.noteCard h3 { font-size: 18px; margin: 8px 0; }
+.date, .muted { color: var(--muted); font-size: 13px; }
+.cardActions { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-top: 22px; }
+.downloadButton { background: var(--blue); color: white; padding: 10px 12px; border-radius: 8px; font-size: 12px; font-weight: 700; }
+.deleteButton { border: 1px solid #f2caca; background: #fff7f7; color: #c43c3c; border-radius: 8px; padding: 9px 12px; cursor: pointer; }
+.empty { text-align: center; background: white; border: 1px dashed #cbd7ec; padding: 50px 20px; border-radius: 16px; }
+.emptyIcon { font-size: 34px; }
+.empty p, .message { color: var(--muted); }
+.empty .primaryButton { margin-top: 10px; }
+.error { color: #bd2929; background: #fff1f1; padding: 11px 13px; border-radius: 8px; }
+footer { text-align: center; padding: 25px; color: #8a96aa; border-top: 1px solid #e7edf7; font-size: 12px; }
+.uploadPage { min-height: 100vh; padding: 35px 20px; }
+.backLink { display: block; max-width: 600px; margin: 0 auto 22px; color: var(--blue); font-weight: 700; }
+.uploadPanel { max-width: 600px; margin: auto; padding: 42px; background: white; border: 1px solid #e7edf7; border-radius: 20px; box-shadow: 0 15px 45px #172c5010; }
+.uploadSymbol { width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center; background: #eaf1ff; color: var(--blue); font-size: 28px; margin-bottom: 23px; }
+.uploadPanel h1 { margin: 10px 0; font-size: 32px; }
+.uploadForm { display: flex; flex-direction: column; gap: 11px; margin-top: 28px; }
+.uploadForm label { margin-top: 8px; font-size: 13px; font-weight: 700; }
+.uploadForm input { width: 100%; padding: 13px; border: 1px solid #dbe3f0; border-radius: 9px; outline: none; }
+.submitButton { margin-top: 13px; font-size: 15px; }
+.submitButton:disabled { opacity: .6; cursor: wait; }
+@media (max-width: 600px) { .navbar { padding: 0 18px; } .brand { font-size: 20px; } .hero { padding: 62px 15px; } .content { margin-top: 38px; } .uploadPanel { padding: 26px 20px; } .sectionHeading { align-items: start; gap: 10px; flex-direction: column; } }
